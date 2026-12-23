@@ -8,7 +8,7 @@ Ein Deckel fehlt, die Box ist noch brauchbar. Gibt es einen passenden Ersatz und
 
 ## 1. Ersatzteil finden
 
-Das Suchfeld akzeptiert **Artikelnummer, Ersatzteilname, Produktname oder Lagerplatz**. Bei einer ungenauen Anfrage hilft ein Begriff wie „Deckel“. Ist die Artikelnummer bekannt, lässt sich die Suche gezielter eingrenzen. Das × im Suchfeld hebt den Filter wieder auf.
+Das Suchfeld akzeptiert **Artikelnummer, Ersatzteilname, Produktname oder Lagerplatz**. Bei einer ungenauen Anfrage hilft ein Begriff wie „Deckel“. Ist die Artikelnummer bekannt, lässt sich die Suche gezielter eingrenzen. Das Leeren des Suchfelds hebt den Filter wieder auf.
 
 ![Dasselbe Suchfeld vor und nach Eingabe von Deckel](bilder/suche.jpg)
 
@@ -46,4 +46,4 @@ Wird ein Teil umgelagert, die Karte auswählen und auf den **Stift neben dem Lag
 
 ---
 
-**Zur Dokumentation** · Die Bilder zeigen zugeschnittene, teils aus mehreren Scrollpositionen zusammengesetzte Originalaufnahmen. Beträge und interne Kennzahlen sind verpixelt. Für die Dokumentation wurden keine Buchungen oder Speicheraktionen ausgeführt. Das Repository enthält die Bedienungsanleitung ohne App-Export oder Datenzugang.
+**Zur Dokumentation** · Die Bilder zeigen zugeschnittene Originalaufnahmen. Nur der Betrag des eingesparten Warenwerts ist verpixelt. Für die Dokumentation wurden keine Buchungen oder Speicheraktionen ausgeführt. Das Repository enthält die Bedienungsanleitung ohne App-Export oder Datenzugang.
